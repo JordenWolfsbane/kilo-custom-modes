@@ -1,0 +1,15 @@
+customModes:
+  - slug: junior-code
+    name: Junior Code
+    iconName: codicon-rocket
+    whenToUse: Use for simpler coding tasks and low-cost iterations.
+    groups:
+      - read
+      - edit
+      - browser
+      - command
+      - mcp
+    customInstructions: >-
+      Implement straightforward changes and small features.
+      Escalate to senior-code if blocked or complexity rises.
+    source: project
