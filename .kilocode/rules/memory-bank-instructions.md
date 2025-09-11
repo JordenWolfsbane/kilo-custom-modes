@@ -43,9 +43,6 @@ The Memory Bank consists of core files and optional context files, all in Markdo
    - Dependencies
    - Tool usage patterns
 
-6. 'approved-scripts.md`
-   List of scripts which have been vetted by security-auditor and approved for auto-approval
-
 ### Additional Files
 Create additional files/folders within memory-bank/ when they help organize:
 - `tasks.md` - Documentation of repetitive tasks and their workflows

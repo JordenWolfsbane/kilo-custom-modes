@@ -10,8 +10,21 @@ Create a Kilo-Code Manager custom_mode which takes tasks from the Orchestrator a
 3. Debug mode should make less use of lengthy bash commands which aren't on the auto-approve list. 
 4. Manager, Code, and Debug modes should make use of vetted Bash/Python scripts in the `scripts/` directory. These can streamline steps like verifying the environment, running pipelines, starting training runs, etc.  Scripts should be vetted by the security auditor before being approved for use.  A list of approved scripts should be kept in the memory-bank.
 5. Code mode split into junior-coder and senior-coder (more powerful LLM).  The two should switch to optimize costs based on task difficulty, with junior-code escalating harder problems to senior-code before calling for a new Debug task with the most powerful LLM.
+6. The system should work autonomously as much as possible, while still maintaining safety to the host machine and remote repository. The manager will commonly be given a task on a fresh git branch with all actions autoapproved except for "Question", including a curated list of commands.
 
 # Outputs:
+The custom configuration file should be organized into manager_config/.kilocode/ so that they can be copied into a new project and configure the project to use the manager workflow and new custom modes appropriately.
+
+## Suggestion docs
+### command_suggestions.md
+    Suggestions on how the user should configure "Execute" auto-approve settings to work with the manager workflow. The context is development within a project folder on a linux machine. The analysis should balance autonomous operation with risks.  Critical risks are limiting damage to the remote repository and the host machine. Kilo Code should not modify files outside of the project folder.
+    List of command prefixes with:
+    - usage
+    - benefits
+    - risk
+    - mitigations
+    - cost-benefit analysis
+    - suggested rules to limit usage of the command.
 
 ## New custom mode .yaml defs
 ### manager:
@@ -28,6 +41,15 @@ Create a Kilo-Code Manager custom_mode which takes tasks from the Orchestrator a
 ### senior-code
     Basically code, but runs a more expensive and powerful LLM.  Should be used for harder code tasks, or escalated to when the standard coder is having issues, before starting a new debug task.
 
-## Global custom instructions
-    To guide existing modes to work with this management flow properly.
+## Project custom instructions
+    A set of instructions to guide existing modes to work with this management flow properly.
+
+## Project Rules
+    To guide safe use of the auto-approved actions.
+    Should specify 
+
+## Validation Plans
+    I intend to test and validate this code in a different repository by A/B testing it against base Kilo Code.  They will work on different clones of the same repository, with the same instruction brief.  They will be judged on quality of final code, amount of required user interaction, and development speed.
+
+
 
