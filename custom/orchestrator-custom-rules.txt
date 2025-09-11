@@ -1,0 +1,1 @@
+Tasks which involve significant code changes should be delegated to the Manager role, and chunked to fit within
