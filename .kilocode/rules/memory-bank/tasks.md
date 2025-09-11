@@ -6,10 +6,10 @@ This file documents repeatable workflows for building and operating the Manager 
 Last performed: 2025-09-08 (UTC)
 
 Files to modify:
-- [custom/manager.yaml](custom/manager.yaml:1) — New file based on the draft in [mode-yaml-drafts.md](.kilocode/rules/memory-bank/mode-yaml-drafts.md:1)
+- [manager_config/manager.yaml](manager_config/manager.yaml:1) — New file based on the draft in [mode-yaml-drafts.md](.kilocode/rules/memory-bank/mode-yaml-drafts.md:1)
 
 Steps:
-1. Create [custom/manager.yaml](custom/manager.yaml:1) with the draft content and Preset A policies:
+1. Create [manager_config/manager.yaml](manager_config/manager.yaml:1) with the draft content and Preset A policies:
    - Branch naming: feature/{ticket}-{slug}
    - CI required checks: unit+lint+type+secrets
    - Security audit strictness: standard
@@ -25,10 +25,10 @@ Important notes:
 Last performed: 2025-09-08 (UTC)
 
 Files to modify:
-- [custom/security-auditor.yaml](custom/security-auditor.yaml:1) — New file based on the draft in [mode-yaml-drafts.md](.kilocode/rules/memory-bank/mode-yaml-drafts.md:1)
+- [manager_config/security-auditor.yaml](manager_config/security-auditor.yaml:1) — New file based on the draft in [mode-yaml-drafts.md](.kilocode/rules/memory-bank/mode-yaml-drafts.md:1)
 
 Steps:
-1. Create [custom/security-auditor.yaml](custom/security-auditor.yaml:1) with:
+1. Create [manager_config/security-auditor.yaml](manager_config/security-auditor.yaml:1) with:
    - groups: read, command, mcp; edit limited to \.md$ for audit notes
    - Baseline tasks: run bandit; review secrets scan (detect-secrets/gitleaks)
    - Outputs: risk rating, issues list, mitigations/waivers
@@ -43,7 +43,7 @@ Important notes:
 Last performed: 2025-09-08 (UTC)
 
 Files to modify:
-- [custom/pytest-engineer.yaml](custom/pytest-engineer.yaml:1)
+- [manager_config/pytest-engineer.yaml](manager_config/pytest-engineer.yaml:1)
 
 Steps:
 1. Replace existing edit rule to allow JS/TS and Python pytest files:

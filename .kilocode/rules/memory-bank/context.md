@@ -1,6 +1,6 @@
 # Context: Kilo-Code Manager Mode
 
-Last updated: 2025-09-09 (UTC) by Manager mode
+Last updated: 2025-09-11 (UTC) by Architect mode
 
 Current focus
 - Execute E2E dry run of Manager gates and capture artifacts (plan, tests, security notes, docs diffs)
@@ -9,7 +9,8 @@ Current focus
 
 Recent changes
 - Implemented custom modes: manager, security-auditor, pytest-engineer (Python tests enabled), junior-code, senior-code
-- Aggregated modes in [custom_modes.yaml](exported_modes/marketplace/custom_modes.yaml:1)
+- Reorganized paths: moved custom/* to manager_config/* and exported_modes/marketplace/* to readonly/marketplace/*
+- Aggregated modes in [custom_modes.yaml](readonly/marketplace/custom_modes.yaml:1) — read-only export; sources live under [manager_config](manager_config/manager.yaml:1)
 - Seeded Approved Scripts list at [approved-scripts.md](.kilocode/rules/memory-bank/approved-scripts.md:1)
 
 Next steps (execution order)
@@ -20,7 +21,7 @@ Next steps (execution order)
 
 Risks and assumptions
 - Some repos may lack mypy or ruff; adjust CI or relax policy per repo
-- Test Engineer mode currently limited to JS/TS; until extended, delegate Python tests to Code mode
+- Pytest Engineer now supports Python and JS/TS tests; verify test file layout aligns with configured regex
 - Security tools availability may vary in CI; allow local fallback and record results
 
 References

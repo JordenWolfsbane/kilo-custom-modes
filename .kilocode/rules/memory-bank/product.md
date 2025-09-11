@@ -86,8 +86,8 @@ Out of scope (non‑goals)
 - Managing infra/provisioning outside the repository scope
 
 Initial integration targets
-- Custom modes live under [custom](custom/manager.yaml:1): [manager.yaml](custom/manager.yaml:1), [pytest-engineer.yaml](custom/pytest-engineer.yaml:1), [security-auditor.yaml](custom/security-auditor.yaml:1)
-- Aggregated export at [exported_modes/marketplace/custom_modes.yaml](exported_modes/marketplace/custom_modes.yaml:1)
+- Custom modes live under [manager_config](manager_config/manager.yaml:1): [manager.yaml](manager_config/manager.yaml:1), [pytest-engineer.yaml](manager_config/pytest-engineer.yaml:1), [security-auditor.yaml](manager_config/security-auditor.yaml:1)
+- Aggregated export at [custom_modes.yaml](readonly/marketplace/custom_modes.yaml:1) — read-only export; sources live under [manager_config](manager_config/manager.yaml:1)
 - Add junior-code and senior-code modes
 
 Open questions

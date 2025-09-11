@@ -226,5 +226,5 @@ Acceptance criteria for Manager
 - PR artifacts structured and linked
 
 Open items
-- Draft YAMLs: custom/manager.yaml, custom/security-auditor.yaml
+- Draft YAMLs: manager_config/manager.yaml, manager_config/security-auditor.yaml
 - PR template alignment (if repo uses one)

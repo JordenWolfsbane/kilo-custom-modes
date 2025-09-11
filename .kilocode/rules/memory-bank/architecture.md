@@ -8,8 +8,8 @@ System components
 
 Source code paths
 - .kilocode/rules/memory-bank
-- custom
-- exported_modes/marketplace
+- manager_config
+- readonly/marketplace
 
 Key decisions
 - Gate-driven state machine with explicit artifacts

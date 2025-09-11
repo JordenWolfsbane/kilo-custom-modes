@@ -1,15 +1,16 @@
 # Mode YAML Drafts for Manager and Security Auditor
 
 These are drafts to be implemented by Code mode as:
-- [custom/manager.yaml](custom/manager.yaml:1)
-- [custom/security-auditor.yaml](custom/security-auditor.yaml:1)
-- Update to [custom/pytest-engineer.yaml](custom/pytest-engineer.yaml:1) to allow Python tests
+- [manager_config/manager.yaml](manager_config/manager.yaml:1)
+- [manager_config/security-auditor.yaml](manager_config/security-auditor.yaml:1)
+- Update to [manager_config/pytest-engineer.yaml](manager_config/pytest-engineer.yaml:1) to allow Python tests
 
 Note: Policies use Preset A: feature/{ticket}-{slug}; CI requires unit+lint+type+secrets; Security audit = standard; Python ML focus.
+Export note: [custom_modes.yaml](readonly/marketplace/custom_modes.yaml:1) is read-only; source YAMLs live under [manager_config](manager_config/manager.yaml:1).
 
 ## Draft: manager.yaml
 
-Target file: [manager.yaml](custom/manager.yaml:1)
+Target file: [manager_config/manager.yaml](manager_config/manager.yaml:1)
 
 ```yaml
 customModes:
@@ -57,7 +58,7 @@ customModes:
 
 ## Draft: security-auditor.yaml
 
-Target file: [security-auditor.yaml](custom/security-auditor.yaml:1)
+Target file: [manager_config/security-auditor.yaml](manager_config/security-auditor.yaml:1)
 
 ```yaml
 customModes:
@@ -93,7 +94,7 @@ customModes:
 
 ## Proposed update: pytest-engineer.yaml to include Python tests
 
-Target file to update: [pytest-engineer.yaml](custom/pytest-engineer.yaml:1)
+Target file to update: [manager_config/pytest-engineer.yaml](manager_config/pytest-engineer.yaml:1)
 
 Replace the existing edit rule with this expanded pattern (supports JS/TS and Python pytest conventions):
 
@@ -112,7 +113,7 @@ Notes:
 
 ## Draft: junior-code.yaml
 
-Target file: [junior-code.yaml](custom/junior-code.yaml:1)
+Target file: [manager_config/junior-code.yaml](manager_config/junior-code.yaml:1)
 
 ```yaml
 customModes:
@@ -134,7 +135,7 @@ customModes:
 
 ## Draft: senior-code.yaml
 
-Target file: [senior-code.yaml](custom/senior-code.yaml:1)
+Target file: [manager_config/senior-code.yaml](manager_config/senior-code.yaml:1)
 
 ```yaml
 customModes:
